@@ -3,6 +3,7 @@
 | --------- | ----------- |
 | soulbound.user.pickup | Soulbinds items to players upon pickup |
 | soulbound.user.use | Soulbinds items to players when they use items |
+| soulbound.user.keep | Allows player to keep soulbound items after death |
 # Administrator permissions
 | Command | Permission Node | Description |
 | --------- | ---------- | --------- |
